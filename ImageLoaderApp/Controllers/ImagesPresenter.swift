@@ -39,6 +39,8 @@ final class ImagesPresenter {
     init(imageLoader: ImageLoaderProtocol = ImageLoader(),
          imageURLProvider: ImageURLProviderProtocol = ImageURLProvider()) {
         self.imageLoader = imageLoader
+        let size = imageLoader.totalStorage()
+        print("Total stored images size: \(size) MB")
         self.imageURLProvider = imageURLProvider
     }
     
